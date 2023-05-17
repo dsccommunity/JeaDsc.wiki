@@ -1,6 +1,6 @@
 # Welcome to the JeaDsc wiki
 
-<sup>*JeaDsc v4.0.0-preview0004*</sup>
+<sup>*JeaDsc v4.0.0-preview0005*</sup>
 
 The DSC resources can help you quickly and consistently deploy JEA endpoints
 across your enterprise.
